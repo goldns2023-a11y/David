@@ -1,0 +1,1440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <div class="topbar">
+  <div class="nav-icons">
+    <a href="#">Hire me on FIVERR</a>
+    |
+    <a href="https://wa.me/+2349013242767">WhatsApp</a>
+  </div>
+</div>
+ <style>
+
+ body {
+    background: rgba(0, 0, 5, 0.9);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: white;
+ }
+
+ .topbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    width: 100%;
+    position: relative;
+ }
+
+ .nav-icons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+ }
+
+ .nav-icons a {
+ color: rgba(105, 165, 405, 0.9);
+ text-decoration: none;
+ font-size: 15px;
+ }
+
+ header {
+ position: relative;
+ display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        left: 0;
+        right: 0;
+        font-family: 'Inter', sans-serif;
+
+ }
+
+ h1 {
+ color: white;
+ }
+
+ .animated-h-one {
+        opacity: 0;
+        filter: blur(1px);
+        transform: translateY(0px) translateX(-20px);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.9s ease-out;
+    }
+
+    .animated-h-one.visible {
+        opacity: 1;
+        filter: blur(0);
+        transform: translateX(0);
+    }
+
+
+
+    .animated-image {
+    position: relative;
+        opacity: 0;
+        filter: blur(1px);
+        transform: translateY(0px) translateX(20px);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.9s ease-out;
+    }
+
+
+
+
+    .animated-image.visible {
+        opacity: 1;
+        filter: blur(0) /*drop-shadow(0 0 20px black)*/ ;
+        transform: translateX(0);
+        transition-delay: 0.4s;
+    }
+
+
+   
+
+ p {
+ color: rgba(105, 165, 405, 0.9);
+ }
+
+ .box {
+ padding: 20px;
+ position: relative;
+ }
+
+ .box::before {
+ content: "";
+ position: absolute;
+ left: 0;
+ bottom: 0;
+ height: 270px;
+ width: 1px;
+ background-color: #1194e8;
+ box-shadow: 0 0 20px #00ffcc;
+ }
+
+ .box-third {
+ height: 250px;
+ width: 250px;
+ border: 1px solid blue;
+ border-radius: 50%;
+ box-shadow:  0 0 20px rgba(99, 0, 255, 0.5), inset 0 0 20px rgba(99, 0, 255, 0.5);
+ margin-top: 50px;
+ }
+
+ .box-third img {
+ max-width: 150%; 
+ height: auto; 
+ margin-left: -65px; 
+ z-index: 1;
+ }
+
+ 
+ header {
+ display: flex;
+ flex-direction: row;
+ justify-content: space-between;
+ align-items: center;
+ padding-right: 10px;
+ padding-left: 10px;
+ gap: 600px;
+ }
+
+ header::after {
+ content: "";
+ position: absolute;
+ right: 0;
+ bottom: 0;
+ height: 270px;
+ width: 1px;
+ background-color: blue;
+ box-shadow: 0 0 20px rgba(99, 0, 255, 0.9);
+ z-index: -1;
+ }
+
+ .about-me {
+ display: flex;
+     flex-direction: column;
+     justify-content: flex-start; 
+     align-items: flex-start; 
+     width: 100%; 
+     padding-left: 30px; 
+     padding-bottom: 30px; 
+     gap: auto;
+ }
+
+ .about-me span {
+ color: white; 
+ word-spacing: 3px; 
+ font-weight: lighter;
+ }
+
+ .about-me p {
+        margin-top: 3px;
+ }
+
+ .animated-h-one-two {
+        opacity: 0;
+        filter: blur(1px);
+        transform: translateY(0px) translateX(-20px);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.9s ease-out;
+    }
+
+    .animated-h-one-two.visible {
+        opacity: 1;
+        filter: blur(0);
+        transform: translateX(0);
+        transition-delay: 0.9s;
+    }
+
+ .skills {
+ display: flex; 
+ flex-direction: column; 
+ justify-content: flex-start; 
+ align-items: flex-start; 
+ width: 100%; 
+ padding-left: 30px; 
+ padding-bottom: 30px; 
+ gap: auto;
+ }
+
+ .skills p {
+ color: white;
+ }
+
+ .animated-skills {
+        opacity: 0;
+        filter: blur(1px);
+        transform: translateY(-25px) translateX(0px);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.9s ease-out;
+    }
+
+    .animated-skills.visible {
+        opacity: 1;
+        filter: blur(0) drop-shadow(0 0 20px black) ;
+        transform: translateX(0);
+        transition-delay: 1.5s;
+    }
+
+ .cards {
+ display: flex; 
+ flex-direction: row; 
+ justify-content: center; 
+ align-items: center; 
+ width: 100%; 
+ gap: 20px;
+ }
+
+
+ .card {
+      background: rgba(255, 255, 255, 0.02);
+      border-radius: 10px;
+      border: 2px solid blue;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 0 20px rgba(0, 0, 255, 0.5), 0 0 20px inset rgba(99, 0, 255, 0.1); 
+      margin-left: 29px;
+    }
+
+
+    .card small {
+      color: rgba(105, 165, 405, 0.9);
+      font-size: 15px;
+    }
+
+
+    .card p {
+     color: white;
+     line-height: 25px;
+    }
+
+
+    .animated-card-one {
+        opacity: 0;
+        filter: blur(1px);
+        transform: translateY(-25px) translateX(0px);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.9s ease-out;
+    }
+
+    .animated-card-one.visible {
+        opacity: 1;
+        filter: blur(0) drop-shadow(0 0 20px black) ;
+        transform: translateX(0);
+        transition-delay: 1.9s;
+    }
+
+    .blue-line {
+        position: relative;
+        width: 50px;
+        height: 1px;
+        border-top: 1px solid blue;
+        box-shadow: 0 0 10px blue;
+        opacity: 0;
+        filter: blur(1px);
+        transform: scale(0);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.4s ease-out;
+    }
+
+    .blue-line.visible {
+    opacity: 1;
+        filter: blur(0) drop-shadow(0 0 20px black) ;
+        transform: scale(1);
+    }
+
+
+
+    .animated-card-two {
+        opacity: 0;
+        filter: blur(1px);
+        transform: translateY(-25px) translateX(0px);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.9s ease-out;
+    }
+
+    .animated-card-two.visible {
+        opacity: 1;
+        filter: blur(0) drop-shadow(0 0 20px black) ;
+        transform: translateX(0);
+        transition-delay: 2.2s;
+    }
+
+
+    .animated-card-three {
+        opacity: 0;
+        filter: blur(1px);
+        transform: translateY(-25px) translateX(0px);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.9s ease-out;
+    }
+
+    .animated-card-three.visible {
+        opacity: 1;
+        filter: blur(0) drop-shadow(0 0 20px black) ;
+        transform: translateX(0);
+        transition-delay: 2.5s;
+    }
+
+    .logos {
+    display: flex; 
+    flex-direction: row; 
+    justify-content: stretch; 
+    align-items: center; 
+    width: 100%; 
+    gap: auto;
+    animation: animate 100s linear infinite;
+    }
+
+    @keyframes animate {
+    to {
+    translate: calc(-5 * 16rem);
+    }
+    }
+
+    
+    .html-five {
+    max-width: 1.5%; 
+    height: auto; 
+    margin-left: -65px; 
+    z-index: 1; 
+    margin: auto;
+    }
+
+
+
+    .css-three {
+    max-width: 2.5%; 
+    height: auto; 
+    margin-left: -65px; 
+    z-index: 1; 
+    margin: auto;
+    }
+
+
+
+    .react {
+    max-width: 1.7%; 
+    height: auto; 
+    margin-left: -65px; 
+    z-index: 1; 
+    margin: auto;
+    }
+
+
+
+    .javascript {
+    max-width: 3.2%; 
+    height: auto; 
+    margin-left: -65px; 
+    z-index: 1; 
+    margin: auto;
+    }
+
+
+
+    .mongodb {
+    max-width: 2.8%; 
+    height: auto; 
+    margin-left: -65px; 
+    z-index: 1; 
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: auto;
+    margin-top: 10px;
+    }
+
+
+
+    .git {
+    max-width: 2%; 
+    height: auto; 
+    margin-left: -65px; 
+    z-index: 1; 
+    margin: auto;
+    }
+
+
+
+    .heroku {
+    max-width: 2%; 
+    height: auto; 
+    margin-left: -65px; 
+    z-index: 1; 
+    margin: auto;
+    }
+
+
+
+    .vs-code {
+    max-width: 2.9%; 
+    height: auto; 
+    margin-left: -65px; 
+    z-index: 1; 
+    margin: auto;
+    }
+
+
+
+    .projects {
+    display: flex; 
+    flex-direction: column; 
+    justify-content: 
+    flex-start; align-items: 
+    flex-start; width: 100%; 
+    padding-left: 30px; 
+    padding-bottom: 30px; 
+    gap: auto;
+    }
+
+    .projects p {
+    color: white;
+    }
+
+    .preview-link {
+        color: #a6c8ff;
+        text-decoration: none;
+        font-family: sans-serif;
+        display: inline-flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 25px;
+        transition: all 0.3s ease;
+    }
+
+
+    .preview-link:hover .arrow {
+        transform: translateX(5px);
+    }
+
+
+    .arrow {
+        transition: transform 0.3s ease;
+    }
+
+
+    .animated-projects {
+        opacity: 0;
+        filter: blur(1px);
+        transform: translateY(-25px) translateX(0px);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.9s ease-out;
+    }
+
+    .animated-projects.visible {
+        opacity: 1;
+        filter: blur(0) drop-shadow(0 0 20px black) ;
+        transform: translateX(0);
+    }
+
+
+
+
+    .cards-two {
+    display: flex; 
+    flex-direction: row; 
+    justify-content: center; 
+    align-items: center; 
+    width: 100%; 
+    gap: 30px;
+    position: relative;
+    z-index: 1;
+    }
+
+    .cards-two img {
+    border-radius: 10px;
+    }
+
+
+    .img-one {
+    max-width: 100%; 
+    height: auto; 
+    margin-left: -65px; 
+    margin: auto; 
+    padding-bottom: 10px;
+    filter: drop-shadow( 0 0 20px blue);
+    position: relative;
+    }
+
+    .img-one:hover {
+    transform: scale(2.0);
+    filter: none;
+    border-radius: 0px;
+    }
+
+
+    .img-two {
+    max-width: 100%; 
+    height: auto; 
+    margin-left: -65px; 
+    margin: auto; 
+    padding-bottom: 10px;
+    filter: drop-shadow( 0 0 20px blue);
+    position: relative;
+    }
+
+    .img-two:hover {
+    transform: scale(2.0);
+    filter: none;
+    border-radius: 0px;
+    }
+
+
+    .img-three {
+    max-width: 100%; 
+    height: auto; 
+    margin-left: -65px; 
+    margin: auto; 
+    padding-bottom: 10px;
+    filter: drop-shadow( 0 0 20px blue);
+    position: relative;
+    }
+
+    .img-three:hover {
+    transform: scale(2.0);
+    filter: none;
+    border-radius: 0px;
+    }
+
+
+    .img-four {
+    max-width: 100%; 
+    height: auto; 
+    margin-left: -65px; 
+    margin: auto; 
+    padding-bottom: 10px;
+    filter: drop-shadow( 0 0 20px blue);
+    position: relative;
+    }
+
+    .img-four:hover {
+    transform: scale(2.0);
+    filter: none;
+    border-radius: 0px;
+    }
+
+
+    .img-five {
+    max-width: 100%; 
+    height: auto; 
+    margin-left: -65px; 
+    margin: auto; 
+    padding-bottom: 10px;
+    filter: drop-shadow( 0 0 20px blue);
+    position: relative;
+    }
+
+    .img-five:hover {
+    transform: scale(2.0);
+    filter: none;
+    border-radius: 0px;
+    }
+
+    .animated-card-four {
+        opacity: 0;
+        filter: blur(1px);
+        transform: translateY(-25px) translateX(0px);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.9s ease-out;
+    }
+
+    .animated-card-four.visible {
+        opacity: 1;
+        filter: blur(0) drop-shadow(0 0 20px black) ;
+        transform: translateX(0);
+        transition-delay: 0.3s;
+    }
+
+    .animated-card-five {
+        opacity: 0;
+        filter: blur(1px);
+        transform: translateY(-25px) translateX(0px);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.9s ease-out;
+    }
+
+    .animated-card-five.visible {
+        opacity: 1;
+        filter: blur(0) drop-shadow(0 0 20px black) ;
+        transform: translateX(0);
+        transition-delay: 0.6s;
+    }
+
+    .animated-card-six {
+        opacity: 0;
+        filter: blur(1px);
+        transform: translateY(-25px) translateX(0px);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.9s ease-out;
+    }
+
+    .animated-card-six.visible {
+        opacity: 1;
+        filter: blur(0) drop-shadow(0 0 20px black) ;
+        transform: translateX(0);
+        transition-delay: 0.9s;
+    }
+
+
+    .animated-card-seven {
+        opacity: 0;
+        filter: blur(1px);
+        transform: translateY(-25px) translateX(0px);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.9s ease-out;
+    }
+
+    .animated-card-seven.visible {
+        opacity: 1;
+        filter: blur(0) drop-shadow(0 0 20px black) ;
+        transform: translateX(0);
+        transition-delay: 1.2s;
+    }
+
+
+    .animated-card-eight {
+        opacity: 0;
+        filter: blur(1px);
+        transform: translateY(-25px) translateX(0px);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.9s ease-out;
+    }
+
+    .animated-card-eight.visible {
+        opacity: 1;
+        filter: blur(0) drop-shadow(0 0 20px black) ;
+        transform: translateX(0);
+        transition-delay: 1.5s;
+    }
+
+    .clients {
+    display: flex; 
+    flex-direction: column; 
+    justify-content: flex-start; 
+    align-items: flex-start; 
+    width: 100%; 
+    padding-left: 30px; 
+    padding-bottom: 30px; 
+    gap: auto;
+    }
+
+    .client-list {
+    display: flex; 
+    flex-direction: row; 
+    justify-content: center; 
+    align-items: center; 
+    width: 100%; 
+    gap: auto;
+    }
+
+    .animated-clients {
+    opacity: 0;
+        filter: blur(1px);
+        transform: scale(0);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.4s ease-out;
+    }
+
+    .animated-clients.visible {
+    opacity: 1;
+        filter: blur(0) drop-shadow(0 0 20px black) ;
+        transform: scale(1);
+    }
+
+
+    .company {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 10px;
+    }
+
+    .company img {
+    max-width: 5%; 
+    height: auto; 
+    margin-left: -65px; 
+    z-index: 1;
+    }
+
+    .company p {
+ color: rgba(105, 165, 405, 0.9);
+ }
+
+ .company-a {
+    opacity: 0;
+        filter: blur(1px);
+        transform: scale(0);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.7s ease-out;
+    }
+
+
+    .company-a.visible {
+    opacity: 1;
+        filter: blur(0) drop-shadow(0 0 20px black) ;
+        transform: scale(1);
+        transition-delay: 0.3s;
+    }
+
+ .company-b {
+    opacity: 0;
+        filter: blur(1px);
+        transform: scale(0);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.7s ease-out;
+    }
+
+
+    .company-b.visible {
+    opacity: 1;
+        filter: blur(0) drop-shadow(0 0 20px black) ;
+        transform: scale(1);
+        transition-delay: 0.6s;
+    }
+
+ .company-c {
+    opacity: 0;
+        filter: blur(1px);
+        transform: scale(0);
+        transition: filter 0.9s ease-out, opacity 0.9s ease-out, transform 0.7s ease-out;
+    }
+
+
+    .company-c.visible {
+    opacity: 1;
+        filter: blur(0) drop-shadow(0 0 20px black) ;
+        transform: scale(1);
+        transition-delay: 0.9s;
+    }
+
+ .let-us-work-together {
+ display: flex; 
+ flex-direction: column; 
+ justify-content: center; 
+ align-items: center;
+ }
+
+ .let-us-work-together p {
+ color: white; 
+ opacity: 0.8; 
+ font-size: 14px;
+ }
+
+ .let-us-work-together span {
+ display: flex; 
+ flex-direction: column; 
+ justify-content: center; 
+ align-items: center;
+ }
+
+ .h-one {
+ margin-top: -20px;
+ }
+
+ .p {
+ color: white; 
+ opacity: 0.8; 
+ font-size: 14px;
+ }
+
+ .let-us-work-together button {
+ background: linear-gradient(260deg, #000000, blue, #8a13ef );
+ background-size: 300% 100%;
+ animation: BackgroundGradient 10s ease infinite; 
+ color: #00ffcc; 
+ border: 2px solid #8a13ef; 
+ border-radius: 20px; 
+ margin-top: 150px; 
+     margin-bottom: 100px; 
+     padding: 10px;
+ }
+
+ .wave {
+position: absolute;
+top: 300vh;
+left: 0;
+right: 0;
+width: 100%;
+height: 100px;
+background: url('data:image/svg+xml;utf8,<svg viewBox="0 0 600 100" xmlns="http://www.w3.org/2000/svg"><path fill="blue" fill-opacity="0.9" d="M0,60 C100,70 200,50 300,60 C400,70 500,50 600,60 V100 H0 Z"/></svg>') repeat-x;
+background-size: 600px 100px;
+animation: waveScroll 3s linear infinite;
+z-index: 3;
+box-shadow: inset 0 0 9200px rgba(0, 0, 255, 0.08);
+}
+
+
+
+.wave.reverse {
+animation: waveScrollReverse 5s linear infinite;
+top: 299vh;
+left: 0;
+right: 0;
+opacity: 0.9;
+z-index: 0;
+background: url('data:image/svg+xml;utf8,<svg viewBox="0 0 600 100" xmlns="http://www.w3.org/2000/svg"><path fill="blue" fill-opacity="0.8" d="M0,60 C100,70 200,50 300,60 C400,70 500,50 600,60 V100 H0 Z"/></svg>')repeat-x;
+background-size: 600px 100px;
+}
+
+
+
+.between {
+position: absolute;
+top: 299.3vh;
+left: 0;
+right: 0;
+width: 100%;
+height: 100px;
+background: url('data:image/svg+xml;utf8,<svg viewBox="0 0 600 100" xmlns="http://www.w3.org/2000/svg"><path fill="black" fill-opacity="0.2" d="M0,60 C100,70 200,50 300,60 C400,70 500,50 600,60 V100 H0 Z"/></svg>')repeat-x;
+background-size: 600px 100px;
+animation: waveScrollReverse 5s linear infinite;
+z-index: 1;
+}
+
+
+
+ 
+
+
+
+
+    @keyframes waveScroll {
+        0% { background-position-x: 0; }
+        100% { background-position-x: -600px; }
+    }
+
+
+
+    @keyframes waveScrollReverse {
+        0% { background-position-x: 0; }
+        100% { background-position-x: 600px; }
+    }
+
+    .one-svg svg {
+    width: 1230px;
+        height: 40px;
+    }
+
+     
+
+    .two-svg svg {
+    width: 1230px;
+        height: 20px;
+    }
+
+    
+
+    .three-svg svg {
+    width: 1230px;
+        height: 20px;
+    }
+
+
+    
+
+    .four-svg svg {
+    width: 1230px;
+        height: 20px;
+    }
+
+
+    @media (max-width: 480px) {
+
+    body {
+        padding: 5px;
+    }
+
+
+    .nav-icons {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 5px;
+        font-size: 9px;
+ }
+
+ .nav-icons a {
+ color: rgba(105, 165, 405, 0.9);
+ text-decoration: none;
+ font-size: 9px;
+ }
+
+
+    header {
+        flex-direction: row;
+        align-items: center;
+        padding-right: 0;
+        padding-left: 0;
+        gap: 2px;
+    }
+
+
+    header::after {
+ content: "";
+ position: absolute;
+ right: 0;
+ bottom: 0;
+ height: 130px;
+ width: 1px;
+ background-color: blue;
+ box-shadow: 0 0 20px rgba(99, 0, 255, 0.9);
+ z-index: -1;
+ }
+
+
+
+    .box {
+        padding: 10px;
+    }
+
+    .box::before {
+ content: "";
+ position: absolute;
+ left: 0;
+ bottom: 0;
+ height: 130px;
+ width: 1px;
+ background-color: #1194e8;
+ box-shadow: 0 0 20px #00ffcc;
+ }
+
+    .text {
+    font-size: 15px
+    }
+
+
+    .second-text {
+    font-size: 9px
+    }
+
+
+    .box-third {
+        height: 120px;
+        width: 120px;
+        margin-top: 20px;
+        margin-right: 8px;
+    }
+
+
+    .box-third img {
+        max-width: 150%;
+        margin-left: -30px;
+    }
+
+
+    .about-me {
+        padding-left: 10px;
+        padding-bottom: 10px;
+        padding-top: 10px;
+    }
+
+
+    .aboutme-text {
+    font-size: 12px;
+    }
+
+
+
+    .subtext-aboutme {
+    font-size: 11px;
+    }
+
+
+
+
+
+    .skills {
+    display: flex; 
+ flex-direction: column; 
+ justify-content: flex-start; 
+ align-items: flex-start;  
+        padding-left: 10px;
+        padding-bottom: 10px;
+    }
+
+
+    .skills-text {
+    font-size: 12px;
+    }
+
+
+    .cards {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+
+
+    .card {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .card small {
+    font-size: 14px;
+    }
+
+    .card p {
+    font-size: 12px;
+    }
+
+
+
+    .logos {
+        animation: none;
+        justify-content: space-around;
+    }
+
+
+
+    .logos img {
+        max-width: 5%;
+        margin: 5px;
+    }
+
+
+
+
+
+    .projects {
+        padding-left: 10px;
+        padding-bottom: 10px;
+    }
+
+
+    .projects-text {
+    font-size: 12px;
+    }
+
+
+
+    .cards-two {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+
+
+    .clients {
+    justify-content: space-around;
+    }
+
+
+
+    .clients-text {
+    font-size: 12px;
+    }
+
+
+    .client-list {
+    margin-top: -30px;
+    padding-left: 10px;
+    }
+
+
+
+    .company-text {
+    font-size: 10px
+    }
+
+    .let-us-work-together {
+        padding: 10px;
+    }
+
+
+
+    .let-us-work-together button {
+        margin-top: 20px;
+        margin-bottom: 20px;
+        font-size: 9px;
+    }
+
+
+    .wave {
+position: absolute;
+top: 610vh;
+left: 0;
+right: 0;
+width: 100%;
+height: 100px;
+background: url('data:image/svg+xml;utf8,<svg viewBox="0 0 600 100" xmlns="http://www.w3.org/2000/svg"><path fill="blue" fill-opacity="0.9" d="M0,60 C100,70 200,50 300,60 C400,70 500,50 600,60 V100 H0 Z"/></svg>') repeat-x;
+background-size: 600px 100px;
+animation: waveScroll 3s linear infinite;
+z-index: 3;
+box-shadow: inset 0 0 9200px rgba(0, 0, 255, 0.08);
+}
+
+
+
+.wave.reverse {
+animation: waveScrollReverse 5s linear infinite;
+top: 609vh;
+left: 0;
+right: 0;
+opacity: 0.9;
+z-index: 0;
+background: url('data:image/svg+xml;utf8,<svg viewBox="0 0 600 100" xmlns="http://www.w3.org/2000/svg"><path fill="blue" fill-opacity="0.8" d="M0,60 C100,70 200,50 300,60 C400,70 500,50 600,60 V100 H0 Z"/></svg>')repeat-x;
+background-size: 600px 100px;
+}
+
+
+
+.between {
+position: absolute;
+top: 609.3vh;
+left: 0;
+right: 0;
+width: 100%;
+height: 100px;
+background: url('data:image/svg+xml;utf8,<svg viewBox="0 0 600 100" xmlns="http://www.w3.org/2000/svg"><path fill="black" fill-opacity="0.2" d="M0,60 C100,70 200,50 300,60 C400,70 500,50 600,60 V100 H0 Z"/></svg>')repeat-x;
+background-size: 600px 100px;
+animation: waveScrollReverse 5s linear infinite;
+z-index: 1;
+}
+
+
+
+ 
+
+
+
+
+    @keyframes waveScroll {
+        0% { background-position-x: 0; }
+        100% { background-position-x: -600px; }
+    }
+
+
+
+    @keyframes waveScrollReverse {
+        0% { background-position-x: 0; }
+        100% { background-position-x: 600px; }
+    }
+
+    }
+
+
+
+
+
+
+
+
+/*::after {
+ content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 50px;
+        background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.9));
+ }*/
+
+
+
+
+
+ </style>
+ </head>
+ <body>
+ <header>
+ <div class="box">
+ <h1 class="animated-h-one text">Hi, I'm<br>David Bajela</h1>
+ <p class="animated-h-one second-text">I am a Frontend Developer</p>
+ </div>
+ <div class="box-third">
+     <img class="animated-image" src="IMG-20241104-WA0050-removebg.png" alt="David Bajela">
+     </div>
+ </header>
+
+<div class="one-svg">
+<svg xmlns="http://www.w3.org/2000/svg">
+<defs>
+<filter id="insetShadow" x="-50%" y="-50%" width="5000%" height="2000000%">
+<feOffset dx="1" dy="1" />
+<feGaussianBlur stdDeviation="9" result="offset-blur" />
+<feComposite in="SourceGraphic" in2="offset-blur" operator="arithmetic" k2="-1" k3="1" />
+<feMerge>
+<feMergeNode in="offset-blur" />
+<feMergeNode in="SourceGraphic" />
+</feMerge>
+</filter>
+</defs>
+<rect x="0" y="0" width="340" height="1" rx="2000" ry="20" fill="blue" opacity="1"
+filter="url(#insetShadow)" />
+</svg>
+</div>
+
+
+<div class="about-me">
+
+<span class="animated-h-one-two aboutme-text">
+ABOUT ME
+</span>
+
+<p class="animated-h-one-two subtext-aboutme">
+I am a professional frontend web developer, I've been developing websites for over a year
+<br>
+<br>
+What am I capable of ?
+<br>
+-  I clone modern landing pages
+<br>
+-  I convert designs (Figma / PSD / Framer / Wix / SquareSpace /etc) to code
+<br>
+-  I fix responsive issues
+<br>
+-  I build portfolio websites
+<br>
+-  I build course websites (Frontend)
+<br>
+-  I add animations / interactivity to websites
+<br>
+-  I deliver accurately and promptly
+<br>
+ and many more...
+</p>
+
+</div>
+
+<div class="two-svg">
+<svg xmlns="http://www.w3.org/2000/svg">
+<defs>
+<filter id="insetShadow" x="-100%" y="-50%" width="5000%" height="2000000%">
+<feOffset dx="1" dy="1" />
+<feGaussianBlur stdDeviation="9" result="offset-blur" />
+<feComposite in="SourceGraphic" in2="offset-blur" operator="arithmetic" k2="-1" k3="1" />
+<feMerge>
+<feMergeNode in="offset-blur" />
+<feMergeNode in="SourceGraphic" />
+</feMerge>
+</filter>
+</defs>
+<rect x="-10" y="10" width="600" height="1" rx="2000" ry="10" fill="blue" opacity="1"
+filter="url(#insetShadow)" />
+</svg>
+</div>
+
+<div class="skills">
+<p class="animated-skills skills-text">SKILLS</p>
+
+    <div class="cards">
+
+    <div class="card animated-card-one">
+          <small>Frontend:</small>
+          <p>HTML 5/6, CSS3, <br> Javascript (ES6+), React.js,<br> Next.js</p>
+        </div>
+
+        <div class="blue-line"></div>
+
+        <div class="card animated-card-two">
+          <small>UI/UX:</small>
+          <p>Responsive Design, <br> User-Centered Design,<br>Wireframing & Prototyping</p>
+        </div>
+
+        <div class="blue-line"></div>
+
+        <div class="card animated-card-three">
+          <small>Tools & Others:</small>
+          <p>Git & GitHub, <br>REST APIs, Canva, <br> Postman, Figma, VS Code</p>
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="logos">
+<img class="html-five" src="html 5.png" alt="html 5">
+<img class="css-three" src="css 3.png" alt="css 3">
+<img class="react" src="react.png" alt="react">
+<img class="javascript" src="javascript.png" alt="javaScript">
+<img class="mongodb" src="mongodb.png" alt="mongodb">
+<img class="git" src="git.png" alt="git">
+<img class="heroku" src="heroku.png" alt="heroku">
+<img class="vs-code" src="vs code.png" alt="vs code">
+</div>
+
+
+<div class="three-svg">
+<svg xmlns="http://www.w3.org/2000/svg">
+<defs>
+<filter id="insetShadow" x="-100%" y="-50%" width="5000%" height="2000000%">
+<feOffset dx="1" dy="1" />
+<feGaussianBlur stdDeviation="9" result="offset-blur" />
+<feComposite in="SourceGraphic" in2="offset-blur" operator="arithmetic" k2="-1" k3="1" />
+<feMerge>
+<feMergeNode in="offset-blur" />
+<feMergeNode in="SourceGraphic" />
+</feMerge>
+</filter>
+</defs>
+<rect x="-10" y="10" width="1900" height="1" rx="2000" ry="10" fill="blue" opacity="1"
+filter="url(#insetShadow)" />
+</svg>
+</div>
+
+<div class="projects">
+<p class="animated-projects projects-text">PROJECTS</p>
+
+    <div class="cards-two">
+
+    <div class="card animated-card-four">
+    <img class="img-one" src="dashboa.jpg" alt="David Bajela">
+          <small>Frontend:</small>
+          <p><span style="color: rgba(99, 0, 255, 1.0);">CampusMarket Dashboard</span> <br> HTML, CSS, JavaScript <br><span style="color: transparent;">dhdhdhdh</span> </p>
+          <a href="dashboard.html" class="preview-link">Live Preview <span class="arrow">→</span></a>
+        </div>
+
+        <div class="card animated-card-five">
+        <img class="img-two" src="1.jpg" alt="David Bajela">
+          <small>Frontend:</small>
+          <p><span style="color: rgba(99, 0, 255, 1.0);">CampusMarket Seller Account Details</span><br> HTML, CSS, JavaScript  <br> </p>
+          <a href="experimenting2.html" class="preview-link">Live Preview <span class="arrow">→</span></a>
+        </div>
+
+        <div class="card animated-card-six">
+        <img class="img-three" src="Capture login.jpg" alt="David Bajela">
+          <small>Frontend:</small>
+          <p><span style="color: rgba(99, 0, 255, 1.0);">CampusMarket Login</span><br> HTML, CSS, JavaScript  <br><span style="color: transparent;">dhdhdhdh</span> </p>
+          <a href="login page.html" class="preview-link">Live Preview <span class="arrow">→</span></a>
+        </div>
+
+        <div class="card animated-card-seven">
+        <img class="img-four" src="Captu.jpg" alt="David Bajela">
+          <small>Frontend:</small>
+          <p>HTML 5/6, CSS3, <br> Javascript (ES6+), <br> React.js, Next.js</p>
+          <a href="web sublime project 001" class="preview-link">Live Preview <span class="arrow">→</span></a>
+        </div>
+
+        <div class="card animated-card-eight">
+        <img class="img-five" src="sell.jpg" alt="David Bajela">
+          <small>Frontend:</small>
+          <p>HTML 5/6, CSS3, <br> Javascript (ES6+), <br> React.js, Next.js</p>
+          <a href="PostpreSellerSignup.html" class="preview-link">Live Preview <span class="arrow">→</span></a>
+        </div>
+
+
+
+    </div>
+    </div>
+
+<div class="four-svg">
+    <svg xmlns="http://www.w3.org/2000/svg">
+<defs>
+<filter id="insetShadow" x="-100%" y="-50%" width="5000%" height="2000000%">
+<feOffset dx="1" dy="1" />
+<feGaussianBlur stdDeviation="9" result="offset-blur" />
+<feComposite in="SourceGraphic" in2="offset-blur" operator="arithmetic" k2="-1" k3="1" />
+<feMerge>
+<feMergeNode in="offset-blur" />
+<feMergeNode in="SourceGraphic" />
+</feMerge>
+</filter>
+</defs>
+<rect x="-10" y="10" width="1900" height="1" rx="2000" ry="10" fill="blue" opacity="1"
+filter="url(#insetShadow)" />
+</svg>
+</div>
+
+
+<div class="clients">
+<p class="animated-clients clients-text" style="color: white;">CLIENTS</p>
+
+    <div class="client-list">
+
+    <div class="company company-a">
+          <img src="IMG-20241104-WA0050-removebg.png" alt="David Bajela">
+          <p class="company-text">COMPANY A</p>
+        </div>
+
+        <div class="company company-b">
+          <img src="IMG-20241104-WA0050-removebg.png" alt="David Bajela" style="max-width: 5%; height: auto; margin-left: -65px; z-index: 1;">
+          <p class="company-text">COMPANY B</p>
+        </div>
+
+        <div class="company company-c">
+          <img src="IMG-20241104-WA0050-removebg.png" alt="David Bajela" style="max-width: 5%; height: auto; margin-left: -65px; z-index: 1;">
+          <p class="company-text">COMPANY C</p>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="let-us-work-together">
+<p>
+LET'S WORK TOGETHER
+</p>
+<span>
+<h1>Need a reliable developer</h1>
+<h1 class="h-one">for your next project?</h1>
+</span>
+
+<p class="p">
+I offer high-quality web development services on Fiverr -- fast delivery, clean and clear communication.
+</p>
+
+<button>HIRE ME ON FIVERR</button>
+
+</div>
+
+<section>
+<div class="wave"></div>
+<div class="between"></div>
+<div class="wave reverse"></div>
+</section>
+
+
+<script>
+const targets = document.querySelectorAll(
+'.animated-h-one, .animated-image, .animated-skills, .animated-h-one-two, .animated-card-one, .blue-line, .animated-card-two, .animated-card-three, .animated-projects, .animated-card-four, .animated-card-five, .animated-card-six, .animated-card-seven, .animated-card-eight, .animated-clients, .company-a, .company-b, .company-c');
+// const target = document.getElementById('image');
+
+const observer = new IntersectionObserver(entries => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+entry.target.classList.add('visible');
+observer.unobserve(entry.target); // stop observing after animation triggers
+}
+});
+});
+
+targets.forEach(target => observer.observe(target));
+</script>
+
+
+</body>
+</html>
